@@ -1,0 +1,48 @@
+{
+  "survey_sample_size": 300,
+  "effective_sample_ztf_ge_50": 277,
+  "standard_wd_negative_controls_fp": "0/10 (0.0%)",
+  "published_positive_controls_live_ztf": [
+    {
+      "name": "ZTF J0139+5245",
+      "flux_drop_pct": 28.5,
+      "asymmetry_z": 30.67,
+      "fdr_q": 0.0035,
+      "status": "RECOVERED"
+    },
+    {
+      "name": "WD 1145+017",
+      "flux_drop_pct": 31.3,
+      "asymmetry_z": 18.91,
+      "fdr_q": 0.0035,
+      "status": "DETECTED"
+    },
+    {
+      "name": "ZTF J0328-1219",
+      "flux_drop_pct": 8.5,
+      "asymmetry_z": 17.91,
+      "fdr_q": 0.0035,
+      "status": "DETECTED"
+    },
+    {
+      "name": "WD 1054-226",
+      "flux_drop_pct": 1.4,
+      "asymmetry_z": 5.02,
+      "fdr_q": 0.0168,
+      "status": "DETECTED"
+    }
+  ],
+  "surviving_new_candidates": 0,
+  "audit_rejected_confounders": [
+    {
+      "target_id": "WDJ012942.79+422817.4",
+      "reason": "Bimodal double-OID match blending a 4.9 arcsec neighbor (dG=+2.21)"
+    }
+  ],
+  "peak_optical_completeness": 0.9722,
+  "peak_completeness_regime": {
+    "fade_depth_frac": 0.95,
+    "duration_days": 365.0
+  },
+  "occurrence_upper_limit_95cl": 0.01112
+}

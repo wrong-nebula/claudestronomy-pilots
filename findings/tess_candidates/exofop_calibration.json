@@ -1,0 +1,210 @@
+{
+  "n_total": 11,
+  "n_cp": 6,
+  "n_fp": 5,
+  "n_fp_phot_gaia_rejectable": 4,
+  "n_fp_rv_only_sb_floor": 1,
+  "cp_tpr": 0.8333333333333334,
+  "fp_fpr_all": 0.0,
+  "fp_fpr_phot_gaia_rejectable": 0.0,
+  "roc_auc_fpp": 1.0,
+  "brier_score_fpp": 0.01341888340711318,
+  "roc_auc_phot_gaia_rejectable": 1.0,
+  "brier_phot_gaia_rejectable": 0.014760771298193759,
+  "mean_cp_fpp": 0.0865291200809541,
+  "median_cp_fpp": 0.05794212830772266,
+  "mean_fp_fpp": 0.9440329481982701,
+  "median_fp_fpp": 0.999998942395839,
+  "mean_neb_nfpp": 0.996453099092524,
+  "records": [
+    {
+      "candidate_id": "EXOFOP-TOI-125.01",
+      "name": "TOI-125.01 (CP)",
+      "tic_id": 52368076,
+      "true_is_fp": false,
+      "fp_subtype": "CP",
+      "disposition": "REJECT_FP",
+      "fpp": 0.21000125772893963,
+      "nfpp": 0.18069038411410843,
+      "prf_p_target": 0.34587558875151364,
+      "log10_rho_ratio": -0.12613930916418353,
+      "gaia_binarity_flags": [],
+      "fail_reasons": [
+        "FAIL_BAYESIAN_NFPP"
+      ]
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-144.01",
+      "name": "TOI-144.01 (CP)",
+      "tic_id": 261136679,
+      "true_is_fp": false,
+      "fp_subtype": "CP",
+      "disposition": "PASS_CANDIDATE",
+      "fpp": 0.03862783715317686,
+      "nfpp": 6.837461859585469e-14,
+      "prf_p_target": 0.9999693358782116,
+      "log10_rho_ratio": -0.022445178775261705,
+      "gaia_binarity_flags": [],
+      "fail_reasons": []
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-175.01",
+      "name": "TOI-175.01 (CP)",
+      "tic_id": 307210830,
+      "true_is_fp": false,
+      "fp_subtype": "CP",
+      "disposition": "PASS_CANDIDATE",
+      "fpp": 0.07595141832994623,
+      "nfpp": 1.0796155094201368e-13,
+      "prf_p_target": 0.9999830330011308,
+      "log10_rho_ratio": -0.33498024652383773,
+      "gaia_binarity_flags": [],
+      "fail_reasons": []
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-270.01",
+      "name": "TOI-270.01 (CP)",
+      "tic_id": 259377017,
+      "true_is_fp": false,
+      "fp_subtype": "CP",
+      "disposition": "PASS_CANDIDATE",
+      "fpp": 0.039932838285499095,
+      "nfpp": 2.6991786146145526e-12,
+      "prf_p_target": 1.0,
+      "log10_rho_ratio": -0.15938909979130314,
+      "gaia_binarity_flags": [],
+      "fail_reasons": []
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-700.01",
+      "name": "TOI-700.01 (CP)",
+      "tic_id": 150428135,
+      "true_is_fp": false,
+      "fp_subtype": "CP",
+      "disposition": "PASS_CANDIDATE",
+      "fpp": 0.12435248475891592,
+      "nfpp": 0.08839287769842609,
+      "prf_p_target": 0.31106952603762594,
+      "log10_rho_ratio": -0.28251819040752074,
+      "gaia_binarity_flags": [],
+      "fail_reasons": []
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-118.01",
+      "name": "TOI-118.01 (CP)",
+      "tic_id": 266980320,
+      "true_is_fp": false,
+      "fp_subtype": "CP",
+      "disposition": "PASS_CANDIDATE",
+      "fpp": 0.030308884229246935,
+      "nfpp": 6.407556075010929e-14,
+      "prf_p_target": 0.9999999779380708,
+      "log10_rho_ratio": -0.12237615270281894,
+      "gaia_binarity_flags": [],
+      "fail_reasons": []
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-151.01",
+      "name": "TOI-151.01 (FP)",
+      "tic_id": 382302241,
+      "true_is_fp": true,
+      "fp_subtype": "NEB",
+      "disposition": "REJECT_FP",
+      "fpp": 0.999998942395839,
+      "nfpp": 0.996453099092524,
+      "prf_p_target": 0.023987401796927064,
+      "log10_rho_ratio": -1.778950346511983,
+      "gaia_binarity_flags": [],
+      "fail_reasons": [
+        "FAIL_STELLAR_DENSITY_MISMATCH",
+        "FAIL_CENTROID_OFFSET",
+        "FAIL_NEARBY_EB_CONTAMINATION",
+        "FAIL_BAYESIAN_NFPP"
+      ]
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-133.01",
+      "name": "TOI-133.01 (FP)",
+      "tic_id": 219338557,
+      "true_is_fp": true,
+      "fp_subtype": "EB",
+      "disposition": "REJECT_FP",
+      "fpp": 0.7202328531061133,
+      "nfpp": 2.09407593893941e-05,
+      "prf_p_target": 0.9352946518053114,
+      "log10_rho_ratio": -0.061741362797754475,
+      "gaia_binarity_flags": [],
+      "fail_reasons": [
+        "FAIL_ODD_EVEN_EB",
+        "FAIL_BAYESIAN_FPP"
+      ]
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-187.01",
+      "name": "TOI-187.01 (FP)",
+      "tic_id": 260304296,
+      "true_is_fp": true,
+      "fp_subtype": "BEB",
+      "disposition": "REJECT_FP",
+      "fpp": 1.0,
+      "nfpp": 5.872682754720084e-14,
+      "prf_p_target": 0.9999999999995914,
+      "log10_rho_ratio": -0.28303873923500056,
+      "gaia_binarity_flags": [
+        "GAIA_IPD_MULTI_PEAK(56.0%)"
+      ],
+      "fail_reasons": [
+        "FAIL_SECONDARY_ECLIPSE",
+        "FAIL_GAIA_BINARITY",
+        "FAIL_BAYESIAN_FPP"
+      ]
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-156.01",
+      "name": "TOI-156.01 (FP)",
+      "tic_id": 220518305,
+      "true_is_fp": true,
+      "fp_subtype": "SB_RV_ONLY",
+      "disposition": "REJECT_FP",
+      "fpp": 0.9999329454893984,
+      "nfpp": 5.925503388061217e-11,
+      "prf_p_target": 0.9999999591298013,
+      "log10_rho_ratio": -0.05321016003691187,
+      "gaia_binarity_flags": [
+        "GAIA_RV_ERR_INFLATED(4.69km/s,8.2x)"
+      ],
+      "fail_reasons": [
+        "FAIL_INSUFFICIENT_TRANSITS",
+        "FAIL_GAIA_RV_BINARY",
+        "FAIL_BAYESIAN_FPP"
+      ]
+    },
+    {
+      "candidate_id": "EXOFOP-TOI-146.01",
+      "name": "TOI-146.01 (FP)",
+      "tic_id": 355636844,
+      "true_is_fp": true,
+      "fp_subtype": "FP_OTHER",
+      "disposition": "REJECT_FP",
+      "fpp": 1.0,
+      "nfpp": 6.511820352244142e-12,
+      "prf_p_target": 9.282498679495785e-228,
+      "log10_rho_ratio": 0.04926597833019222,
+      "gaia_binarity_flags": [
+        "GAIA_RUWE_EXCESS(34.84)",
+        "GAIA_AEN_SIG(30273.5)",
+        "GAIA_IPD_MULTI_PEAK(82.0%)",
+        "GAIA_BP_RP_EXCESS(C*=0.347)"
+      ],
+      "fail_reasons": [
+        "FAIL_LOW_SNR",
+        "FAIL_CENTROID_OFFSET",
+        "FAIL_GAIA_RUWE",
+        "FAIL_BAYESIAN_FPP"
+      ]
+    }
+  ],
+  "mode": "live_exofop_tess_blind_benchmark_v2",
+  "generated_utc": "2026-12-02T20:31:07.763522+00:00",
+  "config_sha256": "98e6a01e5082c0c3f48409e5995ed9bd03e071e5f2eed470543a94a9c1aea4fd"
+}

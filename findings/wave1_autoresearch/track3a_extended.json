@@ -1,0 +1,195 @@
+{
+  "generated_utc": "2026-12-03T11:32:30.938267+00:00",
+  "n_pool": 359,
+  "n_screened": 240,
+  "n_stage1_pass": 5,
+  "dry_streak": 13,
+  "stop_reason": "running",
+  "discoveries": [
+    {
+      "tic_id": 341630071,
+      "candidate_id": "341630071-1-S14-55",
+      "exominer_score": 0.93,
+      "period_days": 183.435,
+      "refined_epoch": 2415.7407505396773,
+      "baseline_days": 948.9197905444257,
+      "n_transits": 3,
+      "depth_ppm": 6108.063801257164,
+      "snr": 34.37674281095815,
+      "fpp": 0.06193205463128282,
+      "nfpp": 1.281598862323337e-13,
+      "p_target": 0.9999997942948217,
+      "gaia_ruwe": 0.878,
+      "tmag": 10.7047,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 3,
+      "ttv_rms_min": 3.1138284230537727,
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [
+          {
+            "name": "TOI-2147 b",
+            "tic_id": 341630071,
+            "period_days": 26.20518,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 0.00013841373393544797,
+            "hostname": "TOI-2147"
+          }
+        ],
+        "toi": [
+          {
+            "name": "2147.01",
+            "tic_id": 341630071,
+            "period_days": 26.204978226299,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "CP"
+          }
+        ],
+        "ctoi": []
+      },
+      "stage1_pass": true,
+      "verified_pass": true
+    },
+    {
+      "tic_id": 292547242,
+      "candidate_id": "292547242-1-S39",
+      "exominer_score": 0.986,
+      "period_days": 7.136,
+      "refined_epoch": 2363.2111297013544,
+      "baseline_days": 27.946149794114262,
+      "n_transits": 4,
+      "depth_ppm": 9096.875296174077,
+      "snr": 9.901548038107961,
+      "fpp": 0.13234969362059956,
+      "nfpp": 6.80669234147004e-08,
+      "p_target": 0.9999856218813321,
+      "gaia_ruwe": 0.95,
+      "tmag": 13.202,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 4,
+      "ttv_rms_min": 5.571758504161001,
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [],
+        "toi": [],
+        "ctoi": []
+      },
+      "stage1_pass": true,
+      "verified_pass": true
+    },
+    {
+      "tic_id": 191446688,
+      "candidate_id": "191446688-1-S1-36",
+      "exominer_score": 0.796,
+      "period_days": 21.876,
+      "refined_epoch": 1537.9885031506033,
+      "baseline_days": 762.3346888532039,
+      "n_transits": 3,
+      "depth_ppm": 792.1598850215463,
+      "snr": 8.775678955511017,
+      "fpp": 0.21865377186966162,
+      "nfpp": 0.007074515117844168,
+      "p_target": 0.5348485229529704,
+      "gaia_ruwe": 1.03,
+      "tmag": 8.8603,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 3,
+      "ttv_rms_min": 16.470037838402714,
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [],
+        "toi": [],
+        "ctoi": []
+      },
+      "stage1_pass": true,
+      "verified_pass": true
+    },
+    {
+      "tic_id": 306996324,
+      "candidate_id": "306996324-1-S37",
+      "exominer_score": 0.909,
+      "period_days": 21.241,
+      "refined_epoch": 2308.8717975070053,
+      "baseline_days": 2553.8844571746968,
+      "n_transits": 8,
+      "depth_ppm": 588.958419766888,
+      "snr": 9.774306691022899,
+      "fpp": 0.3115342318181463,
+      "nfpp": 0.043146865835137924,
+      "p_target": 0.47534096635197653,
+      "gaia_ruwe": 1.138,
+      "tmag": 9.73597,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 8,
+      "ttv_rms_min": 41.2874656760257,
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [
+          {
+            "name": "TOI-776 b",
+            "tic_id": 306996324,
+            "period_days": 8.24662,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 0.00015564444503256056,
+            "hostname": "TOI-776"
+          },
+          {
+            "name": "TOI-776 c",
+            "tic_id": 306996324,
+            "period_days": 15.665323,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 0.00015564444503256056,
+            "hostname": "TOI-776"
+          }
+        ],
+        "toi": [
+          {
+            "name": "776.01",
+            "tic_id": 306996324,
+            "period_days": 15.6653321885248,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "CP",
+            "comments": "TOI-776 c / TOI 776.01"
+          },
+          {
+            "name": "776.02",
+            "tic_id": 306996324,
+            "period_days": 8.24661326950136,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "CP",
+            "comments": "TOI 776.02 / TOI-776 b"
+          }
+        ],
+        "ctoi": [
+          {
+            "name": "306996324.01",
+            "tic_id": 306996324,
+            "period_days": 8.240214,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 0.0005922570553372249,
+            "user_disposition": "PC",
+            "notes": "new CTOI from ORION (https://arxiv.org/abs/1812.08145)"
+          },
+          {
+            "name": "306996324.02",
+            "tic_id": 306996324,
+            "period_days": 15.659957,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 0.0005922570553372249,
+            "user_disposition": "PC",
+            "notes": "new CTOI from ORION (https://arxiv.org/abs/1812.08145)"
+          }
+        ]
+      },
+      "stage1_pass": true,
+      "verified_pass": true
+    }
+  ]
+}

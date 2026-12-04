@@ -1,0 +1,343 @@
+{
+  "generated_utc": "2026-12-03T01:07:34.654966+00:00",
+  "targets": [
+    {
+      "tic_id": 459928783,
+      "candidate_id": "459928783-1-S14-50",
+      "period_days": 11.067,
+      "refined_epoch": 1692.3346934736962,
+      "baseline_days": 923.5903697838485,
+      "n_cadences": 69804,
+      "n_transits": 8,
+      "depth_ppm": 1086.1220079937434,
+      "snr": 9.166239530404452,
+      "fpp": 0.16299193104517118,
+      "nfpp": 0.00016015370068150848,
+      "p_target": 0.8814327331679149,
+      "log10_rho_ratio": 0.3956112188973398,
+      "gaia_ruwe": 1.116,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 8,
+      "ttv_rms_min": 27.822719074489896,
+      "ttvs": [
+        {
+          "epoch_index": 0,
+          "t_linear_btjd": 1692.3346934736962,
+          "oc_minutes": 11.578865589139795
+        },
+        {
+          "epoch_index": 1,
+          "t_linear_btjd": 1703.4016934736962,
+          "oc_minutes": 57.89432794569893
+        },
+        {
+          "epoch_index": 14,
+          "t_linear_btjd": 1847.272693473696,
+          "oc_minutes": -1.9298109315232992
+        },
+        {
+          "epoch_index": 15,
+          "t_linear_btjd": 1858.3396934736961,
+          "oc_minutes": 11.578865589139795
+        },
+        {
+          "epoch_index": 29,
+          "t_linear_btjd": 2013.2776934736962,
+          "oc_minutes": -42.455840493512554
+        },
+        {
+          "epoch_index": 30,
+          "t_linear_btjd": 2024.3446934736962,
+          "oc_minutes": 3.8596218630465984
+        },
+        {
+          "epoch_index": 81,
+          "t_linear_btjd": 2588.761693473696,
+          "oc_minutes": -21.227920246756277
+        },
+        {
+          "epoch_index": 82,
+          "t_linear_btjd": 2599.828693473696,
+          "oc_minutes": -17.36829838370968
+        }
+      ],
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [],
+        "toi": [],
+        "ctoi": []
+      }
+    },
+    {
+      "tic_id": 138588540,
+      "candidate_id": "138588540-2-S14-41",
+      "period_days": 47.804,
+      "refined_epoch": 1703.3942309637225,
+      "baseline_days": 1684.134509886099,
+      "n_cadences": 98811,
+      "n_transits": 4,
+      "depth_ppm": 399.41068800800775,
+      "snr": 8.619795614853324,
+      "fpp": 0.19981701440785038,
+      "nfpp": 1.5305983820501248e-13,
+      "p_target": 0.7396831679152053,
+      "log10_rho_ratio": -0.10304069399193014,
+      "gaia_ruwe": 0.992,
+      "disposition": "REJECT_FP",
+      "fail_reasons": [
+        "FAIL_CENTROID_OFFSET"
+      ],
+      "ttv_n_measured": 4,
+      "ttv_rms_min": 38.88357810387566,
+      "ttvs": [
+        {
+          "epoch_index": 0,
+          "t_linear_btjd": 1703.3942309637225,
+          "oc_minutes": 0.0
+        },
+        {
+          "epoch_index": 4,
+          "t_linear_btjd": 1894.6102309637226,
+          "oc_minutes": -79.83785861648761
+        },
+        {
+          "epoch_index": 15,
+          "t_linear_btjd": 2420.4542309637227,
+          "oc_minutes": 0.0
+        },
+        {
+          "epoch_index": 19,
+          "t_linear_btjd": 2611.6702309637226,
+          "oc_minutes": 22.35460041261655
+        }
+      ],
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [],
+        "toi": [
+          {
+            "name": "1434.01",
+            "tic_id": 138588540,
+            "period_days": 29.871852972519793,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "PC",
+            "comments": "critical L1 candidate; some transits near momentum dumps; possible TTVs causing transits in s21 + s41 to be missed but does match s48 transit"
+          }
+        ],
+        "ctoi": []
+      }
+    },
+    {
+      "tic_id": 167905035,
+      "candidate_id": "167905035-1-S1-65",
+      "period_days": 22.511,
+      "refined_epoch": 1548.665877085361,
+      "baseline_days": 2555.359457201153,
+      "n_cadences": 98772,
+      "n_transits": 5,
+      "depth_ppm": 417.2644917273475,
+      "snr": 10.356565897934273,
+      "fpp": 0.28274389191491445,
+      "nfpp": 6.064110638631423e-13,
+      "p_target": 0.9999919255999752,
+      "log10_rho_ratio": 0.020698847511532687,
+      "gaia_ruwe": 1.177,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 5,
+      "ttv_rms_min": 16.1369489233636,
+      "ttvs": [
+        {
+          "epoch_index": 0,
+          "t_linear_btjd": 1548.665877085361,
+          "oc_minutes": 0.0
+        },
+        {
+          "epoch_index": 33,
+          "t_linear_btjd": 2291.528877085361,
+          "oc_minutes": -17.350554972891675
+        },
+        {
+          "epoch_index": 65,
+          "t_linear_btjd": 3011.880877085361,
+          "oc_minutes": 4.337638743222929
+        },
+        {
+          "epoch_index": 97,
+          "t_linear_btjd": 3732.232877085361,
+          "oc_minutes": 0.0
+        },
+        {
+          "epoch_index": 113,
+          "t_linear_btjd": 4092.408877085361,
+          "oc_minutes": -39.03874868900626
+        }
+      ],
+      "discovery_status": "NEW_UNLISTED_CANDIDATE",
+      "same_star_other_period": {
+        "confirmed": [],
+        "toi": [
+          {
+            "name": "4191.01",
+            "tic_id": 167905035,
+            "period_days": 742.856116365499,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "PC",
+            "comments": "actual period is likely shorter"
+          }
+        ],
+        "ctoi": []
+      }
+    },
+    {
+      "tic_id": 63898957,
+      "candidate_id": "63898957-2-S1-36",
+      "period_days": 10.214,
+      "refined_epoch": 1382.3800577573284,
+      "baseline_days": 2904.835455467676,
+      "n_cadences": 43168,
+      "n_transits": 6,
+      "depth_ppm": 378.7825848710092,
+      "snr": 7.892611381184539,
+      "fpp": 0.034106343291907204,
+      "nfpp": 6.886688609521874e-14,
+      "p_target": 1.0,
+      "log10_rho_ratio": -0.08743565004314319,
+      "gaia_ruwe": 1.253,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 6,
+      "ttv_rms_min": 68.87053284203496,
+      "ttvs": [
+        {
+          "epoch_index": 1,
+          "t_linear_btjd": 1392.5940577573283,
+          "oc_minutes": -38.21056278469651
+        },
+        {
+          "epoch_index": 2,
+          "t_linear_btjd": 1402.8080577573285,
+          "oc_minutes": -50.947417046262025
+        },
+        {
+          "epoch_index": 72,
+          "t_linear_btjd": 2117.7880577573283,
+          "oc_minutes": 0.0
+        },
+        {
+          "epoch_index": 74,
+          "t_linear_btjd": 2138.2160577573286,
+          "oc_minutes": -29.71932661031952
+        },
+        {
+          "epoch_index": 283,
+          "t_linear_btjd": 4272.942057757328,
+          "oc_minutes": 106.14045217971255
+        },
+        {
+          "epoch_index": 284,
+          "t_linear_btjd": 4283.156057757329,
+          "oc_minutes": 118.87730644127807
+        }
+      ],
+      "discovery_status": "KNOWN_CONFIRMED_PLANET",
+      "same_star_other_period": {
+        "confirmed": [
+          {
+            "name": "TOI-261.02",
+            "tic_id": 63898957,
+            "period_days": 13.03935862135,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 0.00016055899226937267,
+            "hostname": "TOI-261"
+          }
+        ],
+        "toi": [
+          {
+            "name": "261.02",
+            "tic_id": 63898957,
+            "period_days": 13.0393586213526,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "CP",
+            "comments": "ambiguous period; many transits; period validated as 13.04 days (S Giacalone 2020); validated planet"
+          }
+        ],
+        "ctoi": []
+      }
+    },
+    {
+      "tic_id": 192415680,
+      "candidate_id": "192415680-1-S14-60",
+      "period_days": 91.172,
+      "refined_epoch": 1796.0303017998772,
+      "baseline_days": 1845.3877075307735,
+      "n_cadences": 47191,
+      "n_transits": 3,
+      "depth_ppm": 2227.654689219245,
+      "snr": 26.34394834204646,
+      "fpp": 0.04800080348445346,
+      "nfpp": 4.578790517987426e-12,
+      "p_target": 0.9999996364711798,
+      "log10_rho_ratio": -0.0039980325547932525,
+      "gaia_ruwe": 1.03,
+      "disposition": "PASS_CANDIDATE",
+      "fail_reasons": [],
+      "ttv_n_measured": 3,
+      "ttv_rms_min": 9.73304322369633,
+      "ttvs": [
+        {
+          "epoch_index": 0,
+          "t_linear_btjd": 1796.0303017998772,
+          "oc_minutes": -3.3061503943584025
+        },
+        {
+          "epoch_index": 12,
+          "t_linear_btjd": 2890.094301799877,
+          "oc_minutes": -9.918451183075227
+        },
+        {
+          "epoch_index": 20,
+          "t_linear_btjd": 3619.4703017998772,
+          "oc_minutes": 13.22460157743365
+        }
+      ],
+      "discovery_status": "KNOWN_CTOI",
+      "same_star_other_period": {
+        "confirmed": [
+          {
+            "name": "TOI-6041 b",
+            "tic_id": 192415680,
+            "period_days": 26.04945,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 6.885177291336032e-05,
+            "hostname": "TOI-6041"
+          },
+          {
+            "name": "TOI-6041 c",
+            "tic_id": 192415680,
+            "period_days": 88.0,
+            "match_type": "tic_and_cone",
+            "sep_arcsec": 6.885177291336032e-05,
+            "hostname": "TOI-6041"
+          }
+        ],
+        "toi": [
+          {
+            "name": "6041.01",
+            "tic_id": 192415680,
+            "period_days": 1094.062167,
+            "match_type": "tic",
+            "sep_arcsec": null,
+            "tfopwg_disposition": "CP",
+            "comments": "actual period likely shorter than max period of ~1094 days"
+          }
+        ],
+        "ctoi": []
+      }
+    }
+  ]
+}

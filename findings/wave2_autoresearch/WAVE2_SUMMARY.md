@@ -1,8 +1,8 @@
 # Claudestronomy Wave-2 7-Track GPU Discovery & Autoresearch — Live Summary
 
-- **Updated (UTC):** `2026-12-03T22:54:15.560385+00:00`
+- **Updated (UTC):** `2026-12-04T08:26:15.798767+00:00`
 - **GPU:** `Tesla T4` | **PyTorch:** `2.14.1+cu130` | **CUDA:** `True`
-- **Status:** `running` | **Elapsed:** `179.6 / 300 min` | **Stop Reason:** `in_progress`
+- **Status:** `COMPLETE` | **Elapsed:** `228.1 / 300 min` | **Stop Reason:** `oof_plateau_85_trials`
 
 ## 1. Track 3B-Full — ExoFOP Period-Alias / Duotransit GPU BLS + Known-Planet Masking
 
@@ -24,10 +24,14 @@
 
 ## 2. Track 4-Sky — Live High-Varindex White Dwarf Planetary-Debris Sweep
 
-- **Catalog Pool (`Varindex >= 2.0`):** `0` | **Screened:** `0` | **SIMBAD/Periodic Vetoes:** `0` | **Surviving Debris Candidates:** **`0`**
+- **Catalog Pool (`Varindex >= 2.0`):** `428` | **Screened:** `28` | **SIMBAD/Periodic Vetoes:** `0` | **Surviving Debris Candidates:** **`4`**
 
 | Target | Gmag | Varindex | BLS Z | Saw Z | Asym Z | Fade | LogBF | Best P (d) | SIMBAD |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| `WDJ174554.62-131753.8` | 14.58 | n/a | 10.3 | 8.3 | 34.6 | 5.8% | 0.0 | 0.999 | `none` |
+| `WDJ034722.19+435858.4` | 14.01 | n/a | 8.9 | 8.6 | 13.3 | 1.9% | 0.0 | 0.334 | `none` |
+| `WDJ113227.41+151730.1` | 14.12 | n/a | 8.5 | 5.0 | 5.7 | 1.3% | 0.0 | 0.334 | `none` |
+| `WDJ094846.56+242124.1` | 14.25 | n/a | 5.6 | 5.6 | 8.3 | 1.9% | -3.4 | 3.461 | `none` |
 
 ## 3. Track 2B — Differentiable Nonlinear 3D TPF Transit De-Blender (PyTorch GPU)
 
@@ -113,8 +117,8 @@
 
 ## 7. Track 1B — Scaled Multimodal + Gaia-Neighbor Set Transformer Autoresearch
 
-- **Real Training Bank:** `186` (+ `27` hard-neg aliases) | **Frozen Blind Holdout:** `32`
-- **Trials Completed:** `150` | **Plateau Streak:** `10/85` | **Analytic Brier / AUC:** `0.2037` / `0.9102`
-- **Best Single (`#139`):** `attn1d/gated_attn/smooth_bce` | **Blind Hybrid Brier:** **`0.1208`** | **Blind Neural Brier:** `0.1182` | **AUC:** **`0.8633`** | **ECE:** `0.1502` | **CP TPR:** `87.5%` | **PG FPR:** `21.4%`
-- **Top-5 Diverse Ensemble (OOF-Selected, Blind Holdout):** **Brier:** **`0.1126`** | **ROC-AUC:** **`0.8711`** | **ECE:** `0.1974`
+- **Real Training Bank:** `368` (+ `55` hard-neg aliases) | **Frozen Blind Holdout:** `32`
+- **Trials Completed:** `320` | **Plateau Streak:** `82/85` | **Analytic Brier / AUC:** `0.2037` / `0.9102`
+- **Best Single (`#237`):** `inception1d/concat/focal` | **Blind Hybrid Brier:** **`0.0990`** | **Blind Neural Brier:** `0.0903` | **AUC:** **`0.8906`** | **ECE:** `0.1643` | **CP TPR:** `87.5%` | **PG FPR:** `7.1%`
+- **Top-5 Diverse Ensemble (OOF-Selected, Blind Holdout):** **Brier:** **`0.1082`** | **ROC-AUC:** **`0.8828`** | **ECE:** `0.1389`
 

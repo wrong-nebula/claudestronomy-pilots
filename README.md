@@ -12,17 +12,18 @@ Observational findings, multi-year TESS QLP FFI confirmations, real-sky benchmar
    - **`TIC 191446688`** (`98.5 ly`, `Tmag = 8.86`, `~2.2 R⊕`, `T_eq ≈ 429 K`, `RUWE = 1.03`, `RV_err = 0.14 km/s`): Confirmed in **2025 Sector 89** (`k = 100`, `SNR = +7.07`, depth `+636.9 ppm` matching 2019 `+643.6 ppm` within `1%`), locking a 6.1-year ephemeris at **`P = 21.87515 d`** (`Stacked QLP SNR = +10.80`).
    - **`TIC 292547242`** (warm sub-Saturn `~7.8 R⊕`, `P(target) = 1.000`, `RUWE = 0.95`): Confirmed across **9 QLP sectors spanning 7.0 years (`2019–2026`)** with **`27 / 28` transits detected** (`Stacked QLP SNR = +27.78`, `P = 7.13925 d`).
    - **`TIC 459928783`** (`P = 11.06681 d`, `Stacked QLP SNR = +12.08` across 11 sectors, `2019–2024`) and **`TIC 138588540`** (`P = 47.804 d`, `8:5` MMR outer candidate in `TOI-1434`).
-2. **Eleven solved ExoFOP period aliases / duotransits (Wave-2 Track 3B-Full, `111 / 154` screened, `27` harmonic/beat traps auto-rejected):**
-   - Includes **5 brand-new duotransit / single-transit period solutions** (`TOI-4317.01` `14× → 25.5916 d`, `TOI-6076.01` `26× → 27.7144 d`, `TOI-1861.01` `11× → 67.5011 d`, `TOI-6249.01` `22× → 49.6365 d`, `TOI-6671.01` Planet Hunters single transit `→ 20.8695 d`), plus multi-sector QLP confirmation of **`TOI-4361.01`** (`28× → 26.4794 d`, `5 / 5` epochs, `SNR = +18.29`) and **`TOI-4191.01`** (`33× → 22.5108 d`).
+2. **Eleven solved ExoFOP period aliases / duotransits (Wave-2 Track 3B-Full, `111 / 154` screened, `27` harmonic/beat traps auto-rejected; `4 / 5` new solutions independently confirmed in 2018–2026 QLP/SPOC data):**
+   - **`TOI-6249.01`** (`1,092 d → 49.63587 d`, `22×`, **mathematically unique lock** via `k = 0, 22, 29`, `gcd(22, 29) = 1`, `+22.8σ`), **`TOI-6076.01`** (`720.57 d → 27.71439 d`, `26×`, **uniquely locked by consecutive transits `k = 52, 53`**, `+9.3σ`), **`TOI-4317.01`** (`358.28 d → 25.59141 d`, `14×`, `3/3` epochs, `+19.4σ`), **`TOI-1861.01`** (`742.51 d → 67.50215 d`, `11×`, `4/4` epochs, `+142.1σ`), **`TOI-6671.01`** (Planet Hunters single transit `→ 20.87471 d`), plus multi-sector QLP confirmation of **`TOI-4361.01`** (`28× → 26.4794 d`, `5/5` epochs, `+18.29σ`) and **`TOI-4191.01`** (`33× → 22.5108 d`).
 3. **Differentiable Nonlinear 3D TPF Transit De-Blender breakthrough (Wave-2 Track 2B, `24` GPU configs on `N = 31` real TPFs):**
    - `nl3d_gau_stu3_bg0` achieved **`0.0%` NEB false-positive rate** (`Mean NEB P(tgt) = 0.0000`, down from `50.0%` on static PRF), while `nl3d_emp_stu3_bg2` pushed **`ROC-AUC = 0.7875`** (`+0.044` above static Empirical PSF `0.7438`) with **`100.0%` Crowded CP recovery**.
-4. **White Dwarf Planetary-Debris Autoresearch & Occurrence Upper Limit (Pilot 2 + Wave-1 Track 4 + Wave-2 Track 4B):**
+4. **White Dwarf Planetary-Debris Autoresearch, Live Sky Sweep & Occurrence Upper Limit (Pilot 2 + Wave-1 Track 4 + Wave-2 Track 4B & 4-Sky):**
    - Calibrated **`< 1.11%` (95% CL)** occurrence upper limit across **300 bright northern Gaia DR3 white dwarfs** (`277` effective WDs, `0/10` standard-WD FPR).
    - GPU asymmetric-debris BLS + sawtooth matched-filter boosted live WD debris recall from **`42.9% → 71.4%` (`5 / 7` published WDs)** at **`100%` precision**, `F1 = 0.8333`, and **`0.0%` Std-WD & CV FPR**.
-5. **New Discovery Tracks — Monotransits/Exocomets (`34` hits) & O−C TTV Anomalies (`49` hits) + Audit-Clean Multimodal Vetter:**
-   - **Track 5:** Screened `104` bright K/M dwarfs → **`34` vetted monotransit / shark-fin exocomet candidates** (`RUWE <= 1.4`, `P(tgt) >= 0.50`).
-   - **Track 6:** Screened `106` bright multi-sector TOIs → **`49` significant TTV anomalies** (`N >= 6`, `dBIC >= 12`, `RMS >= 8 min`), including **4 multi-track cross-hits** (`TIC 456260074`, `TIC 279741379`, `TIC 428673146`, `TIC 397362481`).
-   - **Track 1B (Zero-Peeking Audit-Clean Gaia-Set Transformer, `150` GPU trials):** OOF-selected Top-5 Ensemble achieved **`Blind Brier = 0.1126`** (`AUC = 0.8711`), beating both Raw Analytic (`0.2037`, **`-44.7%`**) and Temp-Scaled Analytic (`0.1620`, **`-30.5%`**) without touching the holdout during selection.
+   - **Track 4-Sky** (`28 / 428` bright northern WDs screened) surfaced **`WDJ174554.62-131753.8`** (`G = 14.58`, `Asym_Z = 34.6`, `Fade = 5.8%`) showing a multi-month `~6–8%` dimming in its latest ZTF season (worth ZTF FPS / bright-edge check; 3 other `G ~ 14.0–14.25` flags visually identified as ZTF bright-edge / `1/3`-day alias systematics).
+5. **New Discovery Tracks — Monotransits/Exocomets (`34` hits, `6/9` top cutouts clean) & O−C TTV Anomalies (`49` hits) + Audit-Clean Multimodal Vetter (`323` GPU Trials, `COMPLETE`):**
+   - **Track 5:** Screened `104` bright K/M dwarfs → **`34` vetted monotransit / shark-fin exocomet candidates** (`RUWE <= 1.4`, `P(tgt) >= 0.50`). Local `±36h` cutout forensics caught `3/9` gap/ramp artifacts and verified clean isolated dips including **`TIC 428673146`** (`7.5h`, `108.6h` from any gap, also TTV-active!) and **`TIC 75427473`** (`4.5h` shark-fin on a `6 ppm` dead-flat baseline).
+   - **Track 6:** Screened `106` bright multi-sector TOIs → **`49` significant TTV anomalies** (`N >= 6`, `dBIC >= 12`, `RMS >= 8 min`), including **4 multi-track cross-hits**.
+   - **Track 1B (Zero-Peeking Audit-Clean Gaia-Set Transformer, `323` GPU trials on `368` clean real TCEs + `55` hard-neg aliases):** Strictly OOF-selected Best Single (`#237`, `inception1d/concat/focal`) hit **`Blind Hybrid Brier = 0.0990`** (**`-51.4%`** vs Raw Analytic `0.2037`, **`-39.7%`** vs Temp-Scaled Analytic `0.1641`; Blind Neural Brier `0.0903`, `AUC = 0.8906`, `CP TPR = 87.5%`, `PG FPR = 7.1%`), and the OOF-selected Top-5 Ensemble achieved **`Blind Brier = 0.1082`** (`AUC = 0.8828`, `ECE = 0.1389`).
 
 ---
 
@@ -48,19 +49,21 @@ Full forensic dossiers & Gaia DR3 dilution proofs: [`findings/forensic_qlp_confi
 
 Full Wave-2 summary & machine-readable tables: [`findings/wave2_autoresearch/WAVE2_SUMMARY.md`](findings/wave2_autoresearch/WAVE2_SUMMARY.md) · [`wave2_state.json`](findings/wave2_autoresearch/wave2_state.json)
 
-### 2A. Track 3B-Full — ExoFOP Period-Alias / Duotransit Solutions (`11` Solved, `27` Traps Rejected)
+### 2A. Track 3B-Full — ExoFOP Period-Alias / Duotransit Solutions (`11` Solved, `4 / 5` New Independently Confirmed in 2018–2026 QLP)
 
-Machine-readable table: [`findings/wave2_autoresearch/track3b_full.json`](findings/wave2_autoresearch/track3b_full.json)
+Machine-readable tables: [`findings/wave2_autoresearch/track3b_full.json`](findings/wave2_autoresearch/track3b_full.json) · [`findings/forensic_qlp_confirmations/wave2_forensics_results.json`](findings/forensic_qlp_confirmations/wave2_forensics_results.json)
 
-| TIC | TOI | ExoFOP P (d) | Solved P (d) | Ratio | Depth (ppm) | SNR | FPP v2 | FPP W1 | P(tgt) |
-| ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 422914082 | **TOI-4317.01** | 358.28 | **25.5916** | `14.00×` | 1,904 | 16.2 | `0.031` | `0.045` | `0.812` |
-| 308301091 | **TOI-6076.01** | 720.57 | **27.7144** | `26.00×` | 1,520 | 11.3 | `0.062` | `0.049` | `0.997` |
-| 323295479 | **TOI-1861.01** | 742.51 | **67.5011** | `11.00×` | 8,279 | 66.9 | `0.068` | `0.140` | `1.000` |
-| 456260074 | **TOI-6249.01** | 1,092.00 | **49.6365** | `22.00×` | 1,621 | 21.0 | `0.078` | `0.088` | `0.944` |
-| 53843023 | **TOI-6671.01** | 100.00 *(single)* | **20.8695** | `4.79×` | 1,047 | 7.4 | `0.080` | `0.070` | `1.000` |
-| 334632624 | **TOI-4361.01** | 741.42 | **26.4794** | `28.00×` | 493 | 11.5 | `0.079` | `0.182` | `0.975` |
-| 167905035 | **TOI-4191.01** | 742.86 | **22.5108** | `33.00×` | 413 | 9.9 | `0.100` | `0.052` | `1.000` |
+| TIC | TOI | ExoFOP P (d) | Refined P (d) | Ratio | QLP Multi-Year Forensic Verdict (2018–2026) | FPP v2 | FPP W1 | P(tgt) |
+| ---: | :--- | ---: | ---: | ---: | :--- | ---: | ---: | ---: |
+| 456260074 | **TOI-6249.01** | 1,092.00 | **49.6359** | `22.00×` | **`CONFIRMED_MULTI_EPOCH`** (`3/3` epochs `k=0,22,29`, **`gcd=1` unique P**, `+22.8σ`) | `0.078` | `0.088` | `0.944` |
+| 308301091 | **TOI-6076.01** | 720.57 | **27.7144** | `26.00×` | **`CONFIRMED_MULTI_EPOCH`** (`3/3` epochs incl. **consecutive `k=52,53`**, `+9.3σ`) | `0.062` | `0.049` | `0.997` |
+| 422914082 | **TOI-4317.01** | 358.28 | **25.5914** | `14.00×` | **`CONFIRMED_MULTI_EPOCH`** (`3/3` epochs `k=0,28,70`, `+19.4σ`, `0` flat) | `0.031` | `0.045` | `0.812` |
+| 323295479 | **TOI-1861.01** | 742.51 | **67.5022** | `11.00×` | **`CONFIRMED_MULTI_EPOCH`** (`4/4` epochs over `6.2 yr`, `+142.1σ`; divisor `742.5/n`) | `0.068` | `0.140` | `1.000` |
+| 53843023 | **TOI-6671.01** | 100.00 *(single)* | **20.8747** | `4.79×` | `PARTIAL_COVERAGE` (`2/2` covered epochs positive, `+4.1σ`, `0` flat) | `0.080` | `0.070` | `1.000` |
+| 334632624 | **TOI-4361.01** | 741.42 | **26.4794** | `28.00×` | **`CONFIRMED_MULTI_EPOCH`** (`5/5` QLP epochs `2019–2025`, `+18.29σ`) | `0.079` | `0.182` | `0.975` |
+| 167905035 | **TOI-4191.01** | 742.86 | **22.5108** | `33.00×` | Confirmed (`3/3` SPOC epochs, `P(tgt)=1.000`) | `0.100` | `0.052` | `1.000` |
+
+![Track 3B-Full 2018-2026 QLP/SPOC Forensic Audit](findings/forensic_qlp_confirmations/02_track3b_new_aliases_qlp_forensics.png)
 
 | `TOI-4317.01` (`14× → 25.59 d`) | `TOI-6076.01` (`26× → 27.71 d`) |
 | :---: | :---: |
@@ -89,19 +92,32 @@ Machine-readable catalogs: [`track5_monotransit.json`](findings/wave2_autoresear
   - **`TIC 428673146` (`TOI-6713.01`):** Track 6 TTV `dBIC = 167.7`, `RMS = 16.4 min` **and** Track 5 monotransit (`7.5h`, `659 ppm`, `SNR = 13.5`).
   - **`TIC 397362481` (`TOI-6276.01`):** Track 6 TTV `dBIC = 111.1`, `RMS = 20.2 min` **and** Track 5 monotransit (`2.5h`, `653 ppm`, `SNR = 12.7`).
 
+- **Local `±36h` Cutout Forensic Audit (`6 / 9` clean isolated dips, `3 / 9` artifacts caught):** Confirmed **`TIC 428673146`** (`108.6 h` from any gap, crisp `7.5 h`, `713 ppm` dip on a TTV-active star), **`TIC 75427473`** (`4.5 h` shark-fin on a `6 ppm` dead-flat baseline), **`TIC 301289516`**, and **`TIC 456260074`** (`k = 29` transit confirming `TOI-6249.01` `49.636 d`), while honestly rejecting `TIC 121490076`, `TIC 397362481`, and `TIC 290348383` as sector-edge/ramp artifacts (and noting `TIC 350023518` is smooth spot modulation).
+
+![Forensic Cutout Audit of Track 5 & Cross-Track Hits](findings/forensic_qlp_confirmations/08_cross_track_and_cutout_forensics.png)
+
 | Track 5 Standout Cutouts | Track 6 Standout O−C TTV Diagrams |
 | :---: | :---: |
 | ![TIC 121490076 Exocomet Sharkfin](findings/wave2_autoresearch/figures/track5/TIC_121490076_EXOCOMET_SHARKFIN.png) | ![TOI-4399.01 O-C TTV](findings/wave2_autoresearch/figures/track6/TOI_4399.01_TIC_464646604_ttv.png) |
 | ![TIC 301289516 Exocomet Sharkfin](findings/wave2_autoresearch/figures/track5/TIC_301289516_EXOCOMET_SHARKFIN.png) | ![TOI-802.01 O-C TTV](findings/wave2_autoresearch/figures/track6/TOI_802.01_TIC_167303382_ttv.png) |
 | ![TIC 428673146 Monotransit](findings/wave2_autoresearch/figures/track5/TIC_428673146_MONOTRANSIT.png) | ![TOI-186.02 O-C TTV](findings/wave2_autoresearch/figures/track6/TOI_186.02_TIC_279741379_ttv.png) |
 
-### 2D. Track 1 & Track 1B — Multimodal + Gaia-Neighbor Set Transformer Autoresearch
+### 2D. Track 1 & Track 1B — Multimodal + Gaia-Neighbor Set Transformer Autoresearch (`COMPLETE`, `323` GPU Trials)
 
 - **Wave-1 Track 1 (`280` trials, `220` TCEs):** OOF Top-5 Ensemble achieved `Brier = 0.0924`, `ROC-AUC = 0.9023` (full summary: [`findings/wave1_autoresearch/WAVE1_SUMMARY.md`](findings/wave1_autoresearch/WAVE1_SUMMARY.md)).
-- **Wave-2 Track 1B (`150` trials, audit-clean zero holdout peeking, clean `CP/KP` vs `FP` labels + Gaia-Neighbor Set Transformer, [`track1b_experiments.jsonl`](findings/wave2_autoresearch/track1b_experiments.jsonl)):**
+- **Wave-2 Track 1B (`323` trials, audit-clean zero holdout peeking, `368` clean `CP/KP` vs `FP` real TCEs + `55` hard-negative aliases + Gaia-Neighbor Set Transformer, [`track1b_experiments.jsonl`](findings/wave2_autoresearch/track1b_experiments.jsonl)):**
   - **Raw Analytic Baseline:** `Brier = 0.2037` (`AUC = 0.9102`)
-  - **Temp-Scaled Analytic Baseline** (fit on train only, `T = 3.78, b = -0.65`): `Brier = 0.1620`
-  - **OOF-Selected Top-5 Diverse Ensemble (Frozen Blind Holdout `N = 32`):** **`Brier = 0.1126`** (`-44.7%` vs raw analytic, **`-30.5%`** vs temp-scaled analytic), **`ROC-AUC = 0.8711`**.
+  - **Temp-Scaled Analytic Baseline** (fit on train only, `T = 3.55, b = -0.62`): `Brier = 0.1641`
+  - **OOF-Selected Best Single (`#237`, `inception1d/concat/focal`):** **`Blind Hybrid Brier = 0.0990`** (`-51.4%` vs raw analytic, **`-39.7%`** vs temp-scaled analytic; Blind Neural Brier `0.0903`, **`ROC-AUC = 0.8906`**, `CP TPR = 87.5%`, `Phot+Gaia FPR = 7.1%`).
+  - **OOF-Selected Top-5 Diverse Ensemble (Frozen Blind Holdout `N = 32`):** **`Brier = 0.1082`**, **`ROC-AUC = 0.8828`**, **`ECE = 0.1389`**.
+
+### 2E. Track 4-Sky — Live Bright Northern WD Planetary-Debris Sweep
+
+Machine-readable catalog: [`findings/wave2_autoresearch/track4_sky.json`](findings/wave2_autoresearch/track4_sky.json) (`28 / 428` screened, `4` automated flags visually audited):
+- **`WDJ174554.62-131753.8`** (`G = 14.58`, `Asym_Z = 34.6`, `Fade = 5.8%`): Multi-month `~6–8%` dimming in the latest ZTF season (`day 2600–2750`); flagged for ZTF Forced Photometry / bright-edge aperture-drift check.
+- `WDJ034722.19+435858.4` (`G = 14.01`), `WDJ113227.41+151730.1` (`G = 14.12`), and `WDJ094846.56+242124.1` (`G = 14.25`): Visually identified as likely ZTF bright-saturation-edge (`G ~ 14.0`) / `1/3`-day sidereal alias systematics.
+
+![WDJ174554.62-131753.8 ZTF light curve](findings/wave2_autoresearch/figures/track4_sky/WDJ174554.62-131753.8_debris.png)
 
 ![Wave-1 Track 1 Autoresearch Trajectory](findings/wave1_autoresearch/track1_autoresearch_trajectory.png)
 
